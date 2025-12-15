@@ -1,0 +1,25 @@
+.player {
+    height: 100vh;
+    display: flex; /* Use flexbox to center the iframe */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+
+}
+
+.player img {
+    position: absolute; /* Position the back arrow absolutely */
+    top: 20px; /* Distance from the top */
+    left: 20px; /* Distance from the left */
+    width: 50px; /* Set the width of the back arrow */
+    cursor: pointer;
+}
+.player iframe {
+ border-radius: 10px;
+}
+.player-info {
+    display: flex;/* Use flexbox to center the text */
+    align-items: center; /* Center vertically */
+    justify-content: space-between; /* Space between title and rating */
+    width: 90%;
+}
