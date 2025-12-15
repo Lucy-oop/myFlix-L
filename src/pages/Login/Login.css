@@ -90,6 +90,13 @@
 .login-spinner img {
     width: 60px;
 }
+.login-disclaimer {
+  color: #b3b3b3;
+  font-size: 13px;
+  margin-top: 8px;
+  max-width: 450px;
+}
+
 
 @media (max-width: 500px){
     .login{
