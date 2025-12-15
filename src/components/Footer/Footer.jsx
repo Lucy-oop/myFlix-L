@@ -30,7 +30,8 @@ const Footer = () => {
             <li>Corporate Information</li>
             <li>Contact Us</li>
         </ul>
-        <p className='copyright-text'> @ 1997-2025 NetFlix, Inc.</p>
+        <p className='disclaimer'>This project is a non-commercial demo and is not affiliated with or endorsed by Netflix.</p>
+        <p className='copyright-text'> © 1997-2025 Netflix, Inc. — Demo project.</p>
     </div>
   )
 }
